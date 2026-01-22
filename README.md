@@ -5,8 +5,8 @@ Simple Rock Paper Scissors website that the user and bot plays for 10 rounds. Th
 
 ## Tech stack
 
-Front end: React.js (vite)
-Styling: Bootstrap 5 
+* **Front end:** React.js (vite)
+* **Styling:** Bootstrap 5 
 
 ## How to run
 If you want to try the simple game:
