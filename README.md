@@ -1,4 +1,4 @@
-# Rock Paper Scissors in Reacy
+# Rock Paper Scissors in React
 
 Simple Rock Paper Scissors website that the user and bot plays for 10 rounds. This was for educational purposes.
 
